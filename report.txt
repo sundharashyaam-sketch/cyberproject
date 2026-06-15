@@ -1,0 +1,12 @@
+VULNERABILITY SCANNER REPORT
+========================================
+Target IP : 127.0.0.1
+Scan Time : 2026-06-15 11:09:01.633644
+
+OPEN PORTS
+--------------------
+No open ports found.
+
+SECURITY WARNINGS
+--------------------
+No major warnings detected.
